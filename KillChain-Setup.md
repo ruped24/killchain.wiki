@@ -45,7 +45,7 @@ Metasploit: To exit metasploit, type exit.
 
 * killchain Option 8
 
-**WiFite**: It is for site survey. Within the context of this console.
+**WiFite**: It is for site survey. Within the framework of this console.
 
 Run wifite in an external terminal to do wireless attacks against target.
 
