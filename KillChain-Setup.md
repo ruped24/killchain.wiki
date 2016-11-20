@@ -1,0 +1,55 @@
+
+# Setting up your “Kill Chain” environment
+
+### Installing Killchain.py
+
+1. sudo apt-get update
+1. sudo apt-get install websploit openvas veil-evasion tor 
+1. sudo git clone https://github.com/ruped24/killchain 
+1. cd killchain 
+1. sudo python killchain.py
+
+### Once the installation is complete. Go through the options on the menu.
+
+* killchain Option 4
+
+OpenVas takes a while on first run. Go get a coffee or two. You can launch multi Kill
+Chain sessions. No need to watch paint dry. Once OpenVas setup has completed;
+Reset openvas web interface admin password by running the commands below in an
+external terminal.
+
+`sudo openvas-start`
+
+`sudo openvasmd --user=admin --new-password=Your_new_reset_admin_password`
+
+Point your browser to https://localhost:9392
+
+Login Username = _admin_
+
+Login Password = _Your_new_reset_admin_password_
+
+* killchain Option 5
+
+Note on Veil-Evasion: Veil-Evasion will complete the setup upon launch. Accept all
+the defaults. This takes a while. Done leave the screen tho, there’re dialog you will
+have to click through. Once it’s complete, it will auto launch.
+
+* killchain Option 6
+
+Websploit: To exit websploit, type exit.
+
+* killchain Option 7
+
+Metasploit: To exit metasploit, type exit.
+
+* killchain Option 8
+
+**WiFite**: It is for site survey. Within the context of this console.
+
+Run wifite in an external terminal to do wireless attacks against target.
+
+**Now you should be cooking with gas :)**
+
+
+
+ 
