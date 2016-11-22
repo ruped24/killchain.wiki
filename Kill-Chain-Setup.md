@@ -16,40 +16,40 @@
 
 * killchain Option 4
 
-OpenVas takes a while on first run. Go get a coffee or two. You can launch multi Kill
-Chain sessions. No need to watch paint dry. Once OpenVas setup has completed;
-Reset openvas web interface admin password by running the commands below in an
-external terminal.
+    OpenVas takes a while on first run. Go get a coffee or two. You can launch multi Kill
+    Chain sessions. No need to watch paint dry. Once OpenVas setup has completed;
+    Reset openvas web interface admin password by running the commands below in an
+    external terminal.
 
 1. `sudo openvas-start`
 
 1. `sudo openvasmd --user=admin --new-password=<Your_new_reset_admin_password>`
 
-Point your browser to https://localhost:9392
+    Point your browser to https://localhost:9392
 
-Login Username = _admin_
+    Login Username = _admin_
 
-Login Password = _Your_new_reset_admin_password_
+    Login Password = _Your_new_reset_admin_password_
 
 * killchain Option 5
 
-Note on Veil-Evasion: Veil-Evasion will complete the setup upon launch. Accept all
-the defaults. This takes a while. Done leave the screen tho, there’re dialog you will
-have to click through. Once it’s complete, it will auto launch.
+    Note on Veil-Evasion: Veil-Evasion will complete the setup upon launch. Accept all
+    the defaults. This takes a while. Done leave the screen tho, there’re dialog you will
+    have to click through. Once it’s complete, it will auto launch.
 
 * killchain Option 6
 
-Websploit: To exit websploit, type exit.
+    Websploit: To exit websploit, type exit.
 
 * killchain Option 7
 
-Metasploit: To exit metasploit, type exit.
+    Metasploit: To exit metasploit, type exit.
 
 * killchain Option 8
 
 **WiFite**: It's for site survey within the framework of this console.
 
-Run wifite in an external terminal to do wireless attacks against target.
+    Run wifite in an external terminal to do wireless attacks against target.
 
 **Now you should be cooking with gas :)**
 
