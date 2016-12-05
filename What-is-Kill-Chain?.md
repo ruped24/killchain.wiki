@@ -3,18 +3,18 @@
 to the structure of an attack; consisting of target identification, force dispatch to
 target, decision, order to attack the target, and finally the destruction of the target.
 
-• Reconnaissance – Uses social engineering to find weaknesses in the target’s security
+• **Reconnaissance** – Uses social engineering to find weaknesses in the target’s security
 posture.
 
-• Weaponization – Crafting attack tools for the target system.
+• **Weaponization** – Crafting attack tools for the target system.
 
-• Delivery – Delivering the attack tools to the target system.
+• **Delivery** – Delivering the attack tools to the target system.
 
-• Exploit – The malicious file intended for an application target system or the
+• **Exploit** – The malicious file intended for an application target system or the
 operating system vulnerabilities control objectives is opened by the victim on target
 system.
 
-• Installation – Remote control program installed on target system.
+• **Installation** – Remote control program installed on target system.
 
 • Command & Control – Successfully compromised hosts will create a C2 channel on
 the Internet to establish a connection with the C2 server.
