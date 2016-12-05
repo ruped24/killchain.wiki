@@ -24,13 +24,13 @@
 1. `sudo openvas-start`
 
 1. `sudo openvasmd --user=admin --new-password=<Your_new_reset_admin_password>`
-
+```
     Point your browser to https://localhost:9392
 
-    Login Username = _admin_
+    Login Username = admin
 
-    Login Password = _Your_new_reset_admin_password_
-
+    Login Password = Your_new_reset_admin_password
+```
 * killchain Option 5
 
     Note on Veil-Evasion: Veil-Evasion will complete the setup upon launch. Accept all
