@@ -16,10 +16,10 @@ system.
 
 • **Installation** – Remote control program installed on target system.
 
-• Command & Control – Successfully compromised hosts will create a C2 channel on
+• **Command & Control** – Successfully compromised hosts will create a C2 channel on
 the Internet to establish a connection with the C2 server.
 
-• Actions – After the preceding process, the attacker will continue to steal information
+• **Actions** – After the preceding process, the attacker will continue to steal information
 about the target system, undermine the integrity and availability of information, and
 further to control the machine to jump to attack other machines, to expand the
 sphere of influence.
