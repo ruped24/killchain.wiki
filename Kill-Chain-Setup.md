@@ -14,7 +14,7 @@
 
 **[Go through the options on the menu](https://drive.google.com/file/d/0B79r4wTVj-CZWHdaSmg2S2gtNmc/view)**
 
-* killchain Option 4
+* **killchain Option 4**
 ```
     OpenVas takes a while on first run. Go get a coffee or two. You can launch multi Kill
     Chain sessions. No need to watch paint dry. Once OpenVas setup has completed;
@@ -31,21 +31,21 @@
 
     Login Password = Your_new_reset_admin_password
 ```
-* killchain Option 5
+* **killchain Option 5**
 ```
     Note on Veil-Evasion: Veil-Evasion will complete the setup upon launch. Accept all
     the defaults. This takes a while. Done leave the screen tho, there’re dialog you will
     have to click through. Once it’s complete, it will auto launch.
 ```
-* killchain Option 6
+* **killchain Option 6**
 
     Websploit: To exit websploit, type exit.
 
-* killchain Option 7
+* **killchain Option 7**
 
     Metasploit: To exit metasploit, type exit.
 
-* killchain Option 8
+* **killchain Option 8**
 
 **WiFite**: It's for site survey within the framework of this console.
 
