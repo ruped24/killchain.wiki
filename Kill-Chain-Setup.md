@@ -51,7 +51,7 @@
 
     Run wifite in an external terminal to do wireless attacks against target.
 
-**Now you should be cooking with gas :)**
+**Now you should be cooking with gas :smiley:**
 
 
 
