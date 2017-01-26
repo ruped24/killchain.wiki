@@ -34,7 +34,7 @@
 * **killchain Option 5**
 ```
     Note on Veil-Evasion: Veil-Evasion will complete the setup upon launch. Accept all
-    the defaults. This takes a while. Done leave the screen tho, there’re dialog you will
+    the defaults. This takes a while. Don't leave the screen tho, there’re dialog you will
     have to click through. Once it’s complete, it will auto launch.
 ```
 * **killchain Option 6**
