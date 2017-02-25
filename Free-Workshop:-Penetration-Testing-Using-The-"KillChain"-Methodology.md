@@ -1,4 +1,4 @@
-[workshop W28 pdf](https://drive.google.com/file/d/0B79r4wTVj-CZdC1KVFFLTVpLdWZwQmV2N1FHVzZDVF9HWkln/view)
+[Workshop W28 pdf](https://drive.google.com/file/d/0B79r4wTVj-CZdC1KVFFLTVpLdWZwQmV2N1FHVzZDVF9HWkln/view)
 
 
 [Installation Video](https://drive.google.com/file/d/0B79r4wTVj-CZVExzNzBkMkFrQjg/view)
