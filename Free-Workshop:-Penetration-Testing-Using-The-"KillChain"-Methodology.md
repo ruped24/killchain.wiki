@@ -1,3 +1,5 @@
+**Courtesy and Disclaimer within**:
+
 [Workshop W28 pdf](https://drive.google.com/file/d/0B79r4wTVj-CZdC1KVFFLTVpLdWZwQmV2N1FHVzZDVF9HWkln/view)
 
 
@@ -7,3 +9,4 @@
 [Installer Script](https://drive.google.com/file/d/0B79r4wTVj-CZQTlyLW9YQ3Rsakk/view)
 
 [LampSecurity Image](https://sourceforge.net/projects/lampsecurity/)
+
