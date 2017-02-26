@@ -1,2 +1,2 @@
-## Here you will find the installation how-to and a free workshop.
+## **Here you will find KillChain Setup and a free pentest workshop.**
 
