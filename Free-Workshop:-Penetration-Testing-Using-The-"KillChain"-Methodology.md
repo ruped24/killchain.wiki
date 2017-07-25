@@ -9,5 +9,5 @@
 
 [LampSecurity Image](https://sourceforge.net/projects/lampsecurity/)
 
-[Skid Tools and Kill Chain Installation Video](https://www.youtube.com/watch?v=B2HH8ueiWxE)
+[Skid Tools and KillChain Installation Video](https://www.youtube.com/watch?v=B2HH8ueiWxE)
 
