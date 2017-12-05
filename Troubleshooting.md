@@ -23,7 +23,7 @@ Method Two: Nondestructive
 
 Create the file   `/usr/local/bin/veil-evasion` and make it executable.
 
-From the command-line
+From the command-line copy/paste
 ```bash
 echo '#!/bin/bash' > /usr/local/bin/veil-evasion
 
