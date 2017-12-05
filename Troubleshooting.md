@@ -14,6 +14,7 @@ Create the file   `/usr/local/bin/veil-evasion` and make it executable.
 
 Method One:
 
+From the command line
 ```bash
 echo '#!/bin/bash' > /usr/local/bin/veil-evasion
 
@@ -31,6 +32,8 @@ cd /usr/share/veil/ && ./Veil.py "$@"
 ```
 
 **Don't Forget:**
+
+Copy/paste
 
 ```bash
 cd /usr/local/bin && chmod +x veil-evasion
