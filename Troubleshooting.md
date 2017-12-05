@@ -30,4 +30,4 @@ With a text editor, create the file veil-evasion in /usr/local/bin
 cd /usr/share/veil/ && ./Veil.py "$@"
 ```
 
-cd /usr/local/bin && chmod +x veil-evasion
+**cd /usr/local/bin && chmod +x veil-evasion**
