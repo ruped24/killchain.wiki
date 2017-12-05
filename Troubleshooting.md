@@ -10,11 +10,24 @@ root@kali:~/killchain#
 
 **Fix:**
 
+Create a file veil-evasion  /usr/local/bin
+
+Method One:
+
+```bash
+echo '#!/bin/bash' > /usr/local/bin/veil-evasion
+
+echo 'cd /usr/share/veil/ && ./Veil.py "$@"' >> /usr/local/bin/veil-evasion
 ```
-bash
+
+Method Two:
+
+Create veil-evasion in /usr/local/bin
+
+```bash
 #!/bin/bash
 
 cd /usr/share/veil/ && ./Veil.py "$@"
 ```
 
-Note: Bug fixing in progess
+cd /usr/local/bin && chmod +x veil-evasion
