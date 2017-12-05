@@ -10,7 +10,7 @@ root@kali:~/killchain#
 
 **Fix:**
 
-Create the file veil-evasion  /usr/local/bin
+Create the file   `/usr/local/bin/veil-evasion` and make it executable
 
 Method One:
 
@@ -22,7 +22,7 @@ echo 'cd /usr/share/veil/ && ./Veil.py "$@"' >> /usr/local/bin/veil-evasion
 
 Method Two:
 
-With a text editor, create the file veil-evasion in /usr/local/bin
+With a text editor, create the file veil-evasion in `/usr/local/bin`
 
 ```bash
 #!/bin/bash
