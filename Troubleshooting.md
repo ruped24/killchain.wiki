@@ -14,7 +14,7 @@ Create the file   `/usr/local/bin/veil-evasion` and make it executable.
 
 Method One:
 
-From the command line
+From the command-line
 ```bash
 echo '#!/bin/bash' > /usr/local/bin/veil-evasion
 
