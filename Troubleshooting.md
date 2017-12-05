@@ -12,7 +12,7 @@ root@kali:~/killchain#
 
 Method One:
 
-Change the [tool](https://github.com/ruped24/killchain/blob/master/killchain.py#L67) name in the `killchain.py` file.
+Change the [tool](https://github.com/ruped24/killchain/blob/master/killchain.py#L67) name in the `killchain.py` file to `veil`.
 
 ```bash
 sed -i 's/veil-evasion/veil/' killchain.py
