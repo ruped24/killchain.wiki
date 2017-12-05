@@ -10,4 +10,4 @@ root@kali:~/killchain#
 
 **Fix:**
 
-In killchain.py change [line 67](https://github.com/ruped24/killchain/blob/master/killchain.py#L67) to 5: [`"Veil-Evasion"`](https://github.com/Veil-Framework/Veil-Evasion/blob/master/Veil-Evasion.py#L46),
+In killchain.py change [line 67](https://github.com/ruped24/killchain/blob/master/killchain.py#L67) to 5: [`"Veil-Evasion.py"`](https://github.com/Veil-Framework/Veil-Evasion/blob/master/Veil-Evasion.py#L46),
