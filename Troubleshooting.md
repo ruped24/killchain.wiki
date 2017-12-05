@@ -10,4 +10,11 @@ root@kali:~/killchain#
 
 **Fix:**
 
+```
+bash
+#!/bin/bash
+
+cd /usr/share/veil/ && ./Veil.py "$@"
+```
+
 Note: Bug fixing in progess
