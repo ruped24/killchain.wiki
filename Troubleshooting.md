@@ -22,7 +22,7 @@ echo 'cd /usr/share/veil/ && ./Veil.py "$@"' >> /usr/local/bin/veil-evasion
 
 Method Two:
 
-Create the file veil-evasion in /usr/local/bin
+With a text editor, create the file veil-evasion in /usr/local/bin
 
 ```bash
 #!/bin/bash
