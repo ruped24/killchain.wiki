@@ -10,9 +10,18 @@ root@kali:~/killchain#
 
 **Fix:**
 
-Create the file   `/usr/local/bin/veil-evasion` and make it executable.
-
 Method One:
+
+Change the [tool](https://github.com/ruped24/killchain/blob/master/killchain.py#L67) name in the `killchain.py` file.
+
+```bash
+sed -i 's/veil-evasion/veil/' killchain.py
+```
+
+
+Method Two:
+
+Create the file   `/usr/local/bin/veil-evasion` and make it executable.
 
 From the command-line
 ```bash
@@ -21,17 +30,7 @@ echo '#!/bin/bash' > /usr/local/bin/veil-evasion
 echo 'cd /usr/share/veil/ && ./Veil.py "$@"' >> /usr/local/bin/veil-evasion
 ```
 
-Method Two:
-
-With a text editor, create the file `veil-evasion` in `/usr/local/bin`
-
-```bash
-#!/bin/bash
-
-cd /usr/share/veil/ && ./Veil.py "$@"
-```
-
-**Don't Forget:**
+**Make executable:**
 
 Copy/paste
 
