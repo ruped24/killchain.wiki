@@ -32,7 +32,7 @@ echo '#!/bin/bash' > /usr/local/bin/veil-evasion
 echo 'cd /usr/share/veil/ && ./Veil.py "$@"' >> /usr/local/bin/veil-evasion
 ```
 
-**Chmod:**
+Change mode:
 
 Copy/paste
 
