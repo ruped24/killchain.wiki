@@ -1,4 +1,6 @@
-## Veil-Evasion 3.0
+## Veil 3.0
+
+Veil Evasion is no longer supported, use Veil 3.0! 
 
 **Error:**
 ```
