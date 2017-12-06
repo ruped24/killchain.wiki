@@ -26,7 +26,9 @@ Create the file   `/usr/local/bin/veil-evasion` and make it executable.
 From the command-line copy/paste
 ```bash
 echo '#!/bin/bash' > /usr/local/bin/veil-evasion
+```
 
+```bash
 echo 'cd /usr/share/veil/ && ./Veil.py "$@"' >> /usr/local/bin/veil-evasion
 ```
 
