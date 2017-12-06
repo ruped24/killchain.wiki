@@ -33,7 +33,7 @@
 ```
 * [**killchain Option 5**](https://github.com/ruped24/killchain/wiki/Troubleshooting)
 ```
-    Note on Veil-Evasion: Veil-Evasion will complete the setup upon launch. Accept all
+    Note on Veil-Evasion: Veil will complete the setup upon launch. Accept all
     the defaults. This takes a while. Don't leave the screen tho, there’re dialog you will
     have to click through. Once it’s complete, it will auto launch.
 ```
