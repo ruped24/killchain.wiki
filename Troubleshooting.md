@@ -46,12 +46,12 @@ cd /usr/local/bin && chmod +x veil-evasion
 
 Phase | Detect | Deny | Disrupt | Degrade | Deceive | Destroy
 ----- | ------ | ---- | ------- | ------- | ------- | -------
-**Reconnaissance** | Web Analytics | Firewall ACL
-**Weaponization** | NIDS | NIPS
-**Delivery** | Vigilant User | Proxy Filter | In-line AV | Queuing
-**Exploitation** | HIDS | Patch | DEP
-**Installation** | HIDS | "chroot" jail | AV
-**Command & Control** | NIDS | Firewall ACL | NIPS | Tarpit | DNS Redirect
-**Actions on Objectives** | Audit Log | | | Quality of Service | Honeypot
+**Reconnaissance** | [Web Analytics](https://en.wikipedia.org/wiki/Web_analytics) | Firewall [ACL](https://en.wikipedia.org/wiki/Access_control_list)
+**Weaponization** | [NIDS](https://en.wikipedia.org/wiki/Intrusion_detection_system#Network_intrusion_detection_systems) | [NIPS](https://en.wikipedia.org/wiki/Intrusion_detection_system#Intrusion_prevention)
+**Delivery** | Vigilant User | Proxy [Filter](https://en.wikipedia.org/wiki/Proxy_server#Filtering_of_encrypted_data) | In-line AV | [Queuing](https://en.wikipedia.org/wiki/Priority_queue)
+**Exploitation** | [HIDS](https://en.wikipedia.org/wiki/Host-based_intrusion_detection_system) | [Patch](https://en.wikipedia.org/wiki/Patch_(computing)) | [DEP](https://en.wikipedia.org/wiki/Executable_space_protection#Windows)
+**Installation** | HIDS | "[chroot](https://en.wikipedia.org/wiki/Chroot)" jail | [AV](https://en.wikipedia.org/wiki/Antivirus_software)
+**Command & Control** | NIDS | Firewall ACL | NIPS | [Tarpit](https://en.wikipedia.org/wiki/Tarpit_(networking)) | [DNS Redirect](https://en.wikipedia.org/wiki/Captive_portal#Redirect_by_DNS)
+**Actions on Objectives** | [Audit Log](https://en.wikipedia.org/wiki/Information_technology_security_audit) | | | [Quality of Service](https://en.wikipedia.org/wiki/Quality_of_service) | [Honeypot](https://en.wikipedia.org/wiki/Honeypot_(computing))
 
  _[Courtesy](https://www.lockheedmartin.com/content/dam/lockheed/data/corporate/documents/LM-White-Paper-Intel-Driven-Defense.pdf)_
