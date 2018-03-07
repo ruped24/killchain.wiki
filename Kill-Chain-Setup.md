@@ -31,7 +31,7 @@
 
     Login Password = Your_new_reset_admin_password
 ```
-* [**killchain Option 5**](https://github.com/ruped24/killchain/wiki/Troubleshooting)
+* [**killchain Option 5**](https://github.com/ruped24/killchain/wiki/Troubleshooting#veil-30)
 ```
     Note on Veil-Evasion: Veil will complete the setup upon launch. Accept all
     the defaults. This takes a while. Don't leave the screen tho, there’re dialog you will
