@@ -54,4 +54,4 @@ Phase | Detect | Deny | Disrupt | Degrade | Deceive | Destroy
 **C2** | NIDS | Firewall ACL | NIPS | Tarpit | DNS Redirect
 **Actions on Objectives** | Audit Log | | | Quality of Service | Honeypot
 
- 
+ _[Courtesy](https://www.lockheedmartin.com/content/dam/lockheed/data/corporate/documents/LM-White-Paper-Intel-Driven-Defense.pdf)_
