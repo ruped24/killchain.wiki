@@ -39,3 +39,19 @@ Change mode: Copy/paste
 ```bash
 cd /usr/local/bin && chmod +x veil-evasion
 ```
+
+---
+## Courses of Action Matrix
+
+
+Phase | Detect | Deny | Disrupt | Degrade | Deceive | Destroy
+----- | ------ | ---- | ------- | ------- | ------- | -------
+**Reconnaissance** | Web Analytics | Firewall ACL
+**Weaponization** | NIDS | NIPS
+**Delivery** | Vigilant User | Proxy Filter | In-line AV | Queuing
+**Exploitation** | HIDS | Patch | DEP
+**Installation** | HIDS | "chroot" jail | AV
+**C2** | NIDS | Firewall ACL | NIPS | Tarpit | DNS Redirect
+**Actions on Objectives** | Audit Log | | | Quality of Service | Honeypot
+
+ 
