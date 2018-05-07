@@ -54,4 +54,3 @@ cd /usr/local/bin && chmod +x veil-evasion
 **Command & Control** | NIDS | Firewall ACL | NIPS | [Tarpit](https://en.wikipedia.org/wiki/Tarpit_(networking)) | [DNS Redirect](https://en.wikipedia.org/wiki/Captive_portal#Redirect_by_DNS)
 **Actions on Objectives** | [Audit Log](https://en.wikipedia.org/wiki/Information_technology_security_audit) | | | [Quality of Service](https://en.wikipedia.org/wiki/Quality_of_service) | [Honeypot](https://en.wikipedia.org/wiki/Honeypot_(computing))
 
- _[Courtesy](https://www.lockheedmartin.com/content/dam/lockheed/data/corporate/documents/LM-White-Paper-Intel-Driven-Defense.pdf)_
