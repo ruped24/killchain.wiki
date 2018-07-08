@@ -7,4 +7,6 @@
 
 [Installer Script](https://drive.google.com/file/d/0B79r4wTVj-CZQTlyLW9YQ3Rsakk/view)
 
-[LampSecurity Image](https://sourceforge.net/projects/lampsecurity/files/CaptureTheFlag/CTF8/ctf8.zip/download) ctf8.zip
+[LampSecurity Image](https://sourceforge.net/projects/lampsecurity/) 
+
+Auto download image: [ctf8.zip](https://sourceforge.net/projects/lampsecurity/files/CaptureTheFlag/CTF8/ctf8.zip/download)
