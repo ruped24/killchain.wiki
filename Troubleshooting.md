@@ -14,7 +14,7 @@ root@kali:~/killchain#
 
 Method One: Destructive
 
-Change the [tool](https://github.com/ruped24/killchain/blob/master/killchain.py#L68) name in the `killchain.py` file to `veil`.
+Change the [tool](https://github.com/ruped24/killchain/blob/master/killchain.py#L68) name from `veil-evasion` in the `killchain.py` file to `veil`.
 
 ```bash
 sed -i 's/veil-evasion/veil/' killchain.py
