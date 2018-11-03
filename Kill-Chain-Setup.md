@@ -21,8 +21,6 @@
     Reset openvas web interface admin password by running the commands below in an
     external terminal.
 ```
-1. `sudo openvas-start`
-
 1. `sudo openvasmd --user=admin --new-password=<Your_new_reset_admin_password>`
 ```
     Point your browser to https://localhost:9392
