@@ -1,6 +1,8 @@
 
 # Setting up your “Kill Chain” environment
 
+### [Linux x86_64 binary standalone executable](https://github.com/ruped24/killchain/releases/tag/v0.3.3)
+
 ### Installing Killchain.py
 
 1. `sudo apt-get update`
