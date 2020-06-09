@@ -12,7 +12,7 @@
 
 ### Once the installation is complete: 
 
-**[Go through the options on the menu](https://www.dropbox.com/s/6273ah565n2ci7b/Killchain2_screencast.MP4?dl=0)**
+**[Go through the options on the menu](https://drive.google.com/file/d/1yozSSfwKIBBlxwn5stnA5-B5smcdlWf1/view?usp=sharing)**
 
 * **killchain Option 4**
 ```
