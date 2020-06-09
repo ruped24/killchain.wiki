@@ -12,7 +12,7 @@
 
 ### Once the installation is complete: 
 
-**[Go through the options on the menu](https://drive.google.com/file/d/1RDgfHN7D4RbPER5XDKNGxP1ajtccqB5G/view?usp=sharing)**
+**[Go through the options on the menu](https://drive.google.com/file/d/1iqe7HJDPUpXoprINpKXBiRgi8LLW1KMS/view?usp=sharing)**
 
 * **killchain Option 4**
 ```
