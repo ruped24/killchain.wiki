@@ -51,7 +51,7 @@
 
 **Now you should be cooking with gas :sunglasses:**
 
-[**Troubleshooting and Courses of Action Matrix**](https://github.com/ruped24/killchain/wiki/Troubleshooting)
+[**Courses of Action Matrix and Troubleshooting**](https://github.com/ruped24/killchain/wiki/Troubleshooting)
 
 
  
