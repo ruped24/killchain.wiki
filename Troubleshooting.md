@@ -5,7 +5,7 @@
 
 Veil Evasion is no longer supported, use Veil 3.0! 
 
-**Error:**
+~~**Error:**~~
 ```
 [*] Check your path /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 
@@ -13,7 +13,7 @@ Veil Evasion is no longer supported, use Veil 3.0!
 root@kali:~/killchain# 
 ```
 
-**The Fix:**
+~~**The Fix:**~~
 
 Method One: Destructive
 
