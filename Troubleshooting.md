@@ -13,7 +13,7 @@
 
 ***
 
-### [Anonymizer](https://github.com/ruped24/toriptables2/wiki/Troubleshooting)
+### [Tor Anonymizer](https://github.com/ruped24/toriptables2/wiki/Troubleshooting)
 
 
 ### Killchain Veil-Evasion:
