@@ -16,7 +16,7 @@
 ### [Anonymizer](https://github.com/ruped24/toriptables2/wiki/Troubleshooting)
 
 
-### Killchain Veil-Evasion
+### Killchain Veil-Evasion:
 
 ~~Veil Evasion is no longer supported, use Veil 3.0!~~ 
 
