@@ -14,6 +14,9 @@
 
 **[Go through the options on the menu](https://drive.google.com/file/d/1Alpn3uYuyAip_jxAmlOfRqlhosUgUDiZ/view?usp=sharing)**
 
+<details><summary>Expand to see menu options</summary>
+<br>
+
 * **killchain Option 4**
 ```
     OpenVas takes a while on first run. Go get a coffee or two. You can launch multi Kill
@@ -49,9 +52,10 @@
 
     Run wifite in an external terminal to do wireless attacks against target.
 
+</details>
+
+[**Courses of Action Matrix**](https://github.com/ruped24/killchain/wiki/Troubleshooting)
+
 **Now you should be cooking with gas :sunglasses:**
-
-[**Courses of Action Matrix and Troubleshooting**](https://github.com/ruped24/killchain/wiki/Troubleshooting)
-
 
  
