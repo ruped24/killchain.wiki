@@ -12,8 +12,12 @@
 **Actions on Objectives** | [Audit Log](https://en.wikipedia.org/wiki/Information_technology_security_audit) | | | [Quality of Service](https://en.wikipedia.org/wiki/Quality_of_service) | [Honeypot](https://en.wikipedia.org/wiki/Honeypot_(computing))
 
 ***
+<details><summary>Expand for Anonymizer</summary>
+<br>
 
-#### [Tor Anonymizer](https://github.com/ruped24/toriptables2/wiki/Troubleshooting)
+[Tor anonymizer](https://github.com/ruped24/toriptables2/wiki/Troubleshooting)
+
+</details>
 
 <details><summary>Expand for Veil-Evasion</summary>
 <br>
