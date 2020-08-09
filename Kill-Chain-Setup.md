@@ -10,6 +10,8 @@
 1. `chmod +x killchain.py` 
 1. `sudo ./killchain.py`
 
+---
+
 ### Once the installation is complete: 
 
 **[Go through the options on the menu](https://drive.google.com/file/d/1Alpn3uYuyAip_jxAmlOfRqlhosUgUDiZ/view?usp=sharing)**
