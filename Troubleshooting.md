@@ -13,10 +13,9 @@
 
 ***
 
-### [Tor Anonymizer](https://github.com/ruped24/toriptables2/wiki/Troubleshooting)
+#### [Tor Anonymizer](https://github.com/ruped24/toriptables2/wiki/Troubleshooting)
 
-
-### Killchain Veil-Evasion:
+<details><summary>Expand for Veil-Evasion</summary>
 
 ~~Veil Evasion is no longer supported, use Veil 3.0!~~ 
 
@@ -58,3 +57,4 @@ Change mode: Copy/paste
 ```bash
 cd /usr/local/bin && chmod +x veil-evasion
 ```
+</details>
