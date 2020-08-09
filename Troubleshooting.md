@@ -29,7 +29,7 @@
 - Veil Evasion is no longer supported, use Veil 3.0!
 ```
 
-**Error:**
+~~**Error:**~~
 ```
 [*] Check your path /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 
