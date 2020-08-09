@@ -17,7 +17,7 @@
 
 <details><summary>Expand for Veil-Evasion</summary>
 
-~~Veil Evasion is no longer supported, use Veil 3.0!~~ 
+Veil Evasion is no longer supported, use Veil 3.0! 
 
 
 **Error:**
