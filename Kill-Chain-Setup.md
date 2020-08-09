@@ -12,7 +12,7 @@
 
 ---
 
-### Once the installation is complete: 
+### Post installation setup: 
 
 **[Go through the options on the menu](https://drive.google.com/file/d/1Alpn3uYuyAip_jxAmlOfRqlhosUgUDiZ/view?usp=sharing)**
 
