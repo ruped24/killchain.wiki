@@ -12,6 +12,9 @@
 **Actions on Objectives** | [Audit Log](https://en.wikipedia.org/wiki/Information_technology_security_audit) | | | [Quality of Service](https://en.wikipedia.org/wiki/Quality_of_service) | [Honeypot](https://en.wikipedia.org/wiki/Honeypot_(computing))
 
 ***
+
+## Troubleshooting
+
 <details><summary>Expand for Anonymizer</summary>
 <br>
 
