@@ -16,7 +16,7 @@
 
 **[Go through the options on the menu](https://drive.google.com/file/d/1Alpn3uYuyAip_jxAmlOfRqlhosUgUDiZ/view?usp=sharing)**
 
-<details><summary>Expand to setup killchain menu options</summary>
+<details><summary>Expand for killchain menu options setup</summary>
 <br>
 
 * **killchain Option 4**
