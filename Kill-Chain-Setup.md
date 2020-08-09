@@ -54,7 +54,7 @@
 
 </details>
 
-[**Courses of Action Matrix**](https://github.com/ruped24/killchain/wiki/Troubleshooting#courses-of-action-matrix)
+[**Courses of Action Matrix & Troubleshooting**](https://github.com/ruped24/killchain/wiki/Troubleshooting#courses-of-action-matrix)
 
 **Now you should be cooking with gas :sunglasses:**
 
