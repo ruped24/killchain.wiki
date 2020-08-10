@@ -18,7 +18,7 @@
 <details><summary>Expand for Anonymizer</summary>
 <br>
 
-[Tor anonymizer](https://github.com/ruped24/toriptables2/wiki/Troubleshooting)
+[Tor anonymizer Troubleshooting](https://github.com/ruped24/toriptables2/wiki/Troubleshooting)
 
 </details>
 
