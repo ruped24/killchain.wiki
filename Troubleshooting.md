@@ -22,7 +22,7 @@
 
 </details>
 
-<details><summary>Expand for Veil-Evasion:legacy</summary>
+<details><summary>Expand for Veil-Evasion</summary>
 <br>
 
 ```diff
