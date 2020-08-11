@@ -9,7 +9,7 @@
 
 [LampSecurity Image](https://sourceforge.net/projects/lampsecurity/) 
 
-<details><summary>Expand for download image</summary><p>
+<details><summary>Expand to download image</summary><p>
 
 [ctf8.zip](https://sourceforge.net/projects/lampsecurity/files/CaptureTheFlag/CTF8/ctf8.zip/download)
 
