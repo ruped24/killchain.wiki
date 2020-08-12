@@ -15,7 +15,7 @@
 
 </details>
 
-:small_red_triangle_down: killchain one-liner installer
+:small_red_triangle_down: killchain.py one-liner installer
 
 ```bash
 sudo apt-get update && sudo apt-get install websploit openvas veil-evasion tor && sudo git clone https://github.com/ruped24/killchain.git && cd killchain && chmod +x killchain.py && sudo ./killchain.py
