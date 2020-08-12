@@ -10,7 +10,7 @@
 1. `sudo apt-get install websploit openvas veil-evasion tor` 
 1. `sudo git clone https://github.com/ruped24/killchain.git` 
 1. `cd killchain`
-1. `chmod +x killchain.py` 
+1. `sudo chmod +x killchain.py` 
 1. `sudo ./killchain.py`
 
 </details>
