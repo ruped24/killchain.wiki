@@ -14,7 +14,7 @@
 
 ### Post installation setup: 
 
-:small_red_triangle_down: **[Go through the options on the menu](https://drive.google.com/file/d/1Alpn3uYuyAip_jxAmlOfRqlhosUgUDiZ/view?usp=sharing)**
+**[Go through the options on the menu](https://drive.google.com/file/d/1Alpn3uYuyAip_jxAmlOfRqlhosUgUDiZ/view?usp=sharing)**
 
 <details><summary>Expand for killchain menu setup options </summary>
 <br>
