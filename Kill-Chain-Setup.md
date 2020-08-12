@@ -14,7 +14,7 @@
 
 ### Post installation setup: 
 
-**[Go through the options on the menu](https://drive.google.com/file/d/1Alpn3uYuyAip_jxAmlOfRqlhosUgUDiZ/view?usp=sharing)**
+:small_red_triangle_down: **[Go through the options on the menu](https://drive.google.com/file/d/1Alpn3uYuyAip_jxAmlOfRqlhosUgUDiZ/view?usp=sharing)**
 
 <details><summary>Expand for killchain menu setup options </summary>
 <br>
@@ -55,6 +55,8 @@
     Run wifite in an external terminal to do wireless attacks against target.
 
 </details>
+
+---
 
 [**Courses of Action Matrix & Troubleshooting**](https://github.com/ruped24/killchain/wiki/Troubleshooting#courses-of-action-matrix)
 
