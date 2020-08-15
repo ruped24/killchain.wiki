@@ -1,6 +1,8 @@
 
 # Setting up your “Kill Chain” environment
 
+---
+
 ### Installing Killchain.py:
 <details>
 <summary>Expand for installation commands</summary>
