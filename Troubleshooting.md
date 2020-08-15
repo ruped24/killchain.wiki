@@ -25,10 +25,6 @@
 <details><summary>Expand for Veil-Evasion</summary>
 <br>
 
-```diff
-- Veil Evasion is no longer supported, use Veil 3.0!
-```
-
 ~~**[Fixed]:**~~
 ```
 [*] Check your path /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
@@ -66,6 +62,11 @@ Change mode: Copy/paste
 ```bash
 cd /usr/local/bin && chmod +x veil-evasion
 ```
+
+```diff
+- Veil Evasion is no longer supported, use Veil 3.0!
+```
+
 </details>
 
 ***
