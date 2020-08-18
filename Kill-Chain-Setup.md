@@ -3,7 +3,7 @@
 
 ---
 
-### Installing Killchain.py:
+### [Installing Killchain.py](https://drive.google.com/file/d/1TVVQVn1Kpmf0vpz7kB5jSqYQ-zRaI4Rv/view):
 <details>
 <summary>Expand for installation commands</summary>
 <br>
@@ -17,7 +17,7 @@
 
 </details>
 
-:small_red_triangle_down: [killchain.py one-liner installation](https://drive.google.com/file/d/1TVVQVn1Kpmf0vpz7kB5jSqYQ-zRaI4Rv/view)
+:small_red_triangle_down: killchain.py one-liner installation
 
 ```bash
 sudo apt-get update && sudo apt-get -y install websploit openvas veil-evasion tor && sudo git clone https://github.com/ruped24/killchain.git && cd killchain && sudo chmod +x killchain.py && sudo ./killchain.py
