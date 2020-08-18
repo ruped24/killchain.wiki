@@ -1,4 +1,4 @@
-## Courses of Action Matrix
+## Courses of Action Matrix:
 ---
 
 [Phase](https://github.com/ruped24/killchain/wiki/What-is-Kill-Chain%3F) | Detect | Deny | Disrupt | Degrade | Deceive | Destroy
@@ -13,7 +13,7 @@
 
 ***
 
-## Troubleshooting
+## Troubleshooting:
 <details><summary>Expand for troubleshooting</summary>
 <br>
 
