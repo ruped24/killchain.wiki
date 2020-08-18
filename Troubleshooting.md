@@ -14,6 +14,8 @@
 ***
 
 ## Troubleshooting
+<details><summary>Expand for troubleshooting</summary>
+<br>
 
 <details><summary>Expand for Anonymizer</summary>
 <br>
@@ -66,6 +68,8 @@ cd /usr/local/bin && chmod +x veil-evasion
 ```diff
 - Veil Evasion is no longer supported, use Veil 3.0!
 ```
+
+</details>
 
 </details>
 
