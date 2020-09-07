@@ -49,7 +49,7 @@ sudo apt-get update && sudo apt-get -y install websploit openvas veil-evasion to
 * **killchain Option 5**
 ```
     Note on Veil-Evasion: Veil will complete the setup upon launch. Accept all
-    the defaults. This takes a while. Don't leave the screen tho, there’re dialog you will
+    the defaults. This takes a while. Don't leave the screen tho, there’re dialogs you will
     have to click through. Once it’s complete, it will auto launch.
 ```
 * **killchain Option 6**
