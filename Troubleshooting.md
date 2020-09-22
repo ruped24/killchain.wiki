@@ -24,6 +24,17 @@
 
 </details>
 
+<details><summary>Expand for Openvas</summary>
+<br>
+
+Openvas appears to be broken in Kali 2020.2. grrr
+
+There is no openvas-setup file anymore.
+
+I'll get back with a solution. Check back here.
+
+</details>
+
 <details><summary>Expand for Veil-Evasion</summary>
 <br>
 
