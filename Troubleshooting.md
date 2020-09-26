@@ -33,7 +33,7 @@
 
 OpenVAS is changing the name, the new command gvm will replace all openvas commands.
 
-Since Kali Rolling updated repository, we now should use gvm instead of openvas commands
+Since Kali Rolling updated repository, we now should use gvm instead of openvas commands.
 
 
 `sudo apt install gvm -y`
