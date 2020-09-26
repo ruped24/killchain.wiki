@@ -41,11 +41,10 @@ sudo apt-get update && sudo apt-get -y install websploit openvas veil-evasion to
 
 **Other gvm commands:**
 <details><summary>Expand for other gvm commands</summary>
-<br>
 
-`sudo gvm-feed-update`
+* `sudo gvm-feed-update`
 
-`sudo gvm-start`
+* `sudo gvm-start`
 
 </details>
 
