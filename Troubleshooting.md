@@ -27,11 +27,17 @@
 <details><summary>Expand for Openvas</summary>
 <br>
 
-Openvas appears to be broken in Kali 2020.2. grrr
+**Fix OpenVAS – command not found in Kali Linux 2020.2**
 
-There is no openvas-setup file anymore.
+`sudo apt install gvm -y`
 
-I'll get back with a solution. Check back here.
+`sudo gvm-setup`
+
+**Other gvm commands:**
+
+`sudo gvm-feed-update`
+
+`sudo gvm-start`
 
 </details>
 
