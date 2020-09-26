@@ -37,7 +37,12 @@ sudo apt-get update && sudo apt-get -y install websploit openvas veil-evasion to
     Reset openvas web interface admin password by running the commands below in an
     external terminal.
 ```
-`sudo openvasmd --user=admin --new-password=<Your_new_reset_admin_password>`
+~~`sudo openvasmd --user=admin --new-password=<Your_new_reset_admin_password>`~~
+
+
+```bash
+sudo gvm-check-setup
+```
 ```
     Point your browser to https://localhost:9392
 
@@ -45,6 +50,7 @@ sudo apt-get update && sudo apt-get -y install websploit openvas veil-evasion to
 
     Login Password = Your_new_reset_admin_password
 ```
+
 * **killchain Option 5**
 ```
     Note on Veil-Evasion: Veil will complete the setup upon launch. Accept all
