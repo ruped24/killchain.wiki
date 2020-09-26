@@ -24,12 +24,17 @@
 
 </details>
 
-<details><summary>Expand for Openvas</summary>
+<details><summary>Expand for OpenVas</summary>
 <br>
 
 ~**[[Fixed]](https://github.com/ruped24/killchain/commit/f231e9738bafcee93b2f0e88ca3f8fff49bd5229)**~ OpenVAS – sudo: openvas-setup: command not found. 
 
-Kali Linux 2020.2
+**The Fix**: Kali Linux 2020.2
+
+OpenVAS is changing the name, the new command gvm will replace all openvas commands.
+
+Since Kali Rolling updated repository, we now should use gvm instead of openvas commands
+
 
 `sudo apt install gvm -y`
 
