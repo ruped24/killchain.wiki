@@ -34,14 +34,15 @@ sudo apt-get update && sudo apt-get -y install websploit openvas veil-evasion to
 ```
     OpenVas takes a while on first run. Go get a coffee or two. You can launch multi Kill
     Chain sessions. No need to watch paint dry. Once OpenVas setup has completed;
-    Reset openvas web interface admin password by running the commands below in an
+    Reset openvas web interface admin password, sync the NVT database and start the web interface by running the commands below in an
     external terminal.
 ```
+
+ `sudo gvmd --user=admin --new-password=<Your_new_reset_admin_password>`
+
 `ospd-openvas`
    
 `sudo gvm-start`
-
- `sudo gvmd --user=admin --new-password=<Your_new_reset_admin_password>`
 
 **Other gvm commands:**
 <details><summary>Expand for other gvm commands</summary>
