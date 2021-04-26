@@ -34,7 +34,8 @@ sudo apt-get update && sudo apt-get -y install websploit openvas veil-evasion to
 ```
     OpenVas takes a while on first run. Go get a coffee or two. You can launch multi Kill
     Chain sessions. No need to watch paint dry. Once OpenVas setup has completed;
-    Reset openvas web interface admin password, sync the NVT database and start the web interface by running the commands below in an
+    Reset openvas web interface admin password then sync the NVT database and 
+    finally start the web interface by running the commands below in an
     external terminal.
 ```
 
