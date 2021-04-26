@@ -37,7 +37,11 @@ sudo apt-get update && sudo apt-get -y install websploit openvas veil-evasion to
     Reset openvas web interface admin password by running the commands below in an
     external terminal.
 ```
-    sudo gvmd --user=admin --new-password=<Your_new_reset_admin_password>
+`ospd-openvas`
+   
+`sudo gvm-start`
+
+ `sudo gvmd --user=admin --new-password=<Your_new_reset_admin_password>`
 
 **Other gvm commands:**
 <details><summary>Expand for other gvm commands</summary>
